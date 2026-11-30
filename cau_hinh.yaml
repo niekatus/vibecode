@@ -1,0 +1,39 @@
+# Cau hinh du an League of Legends esports 2026
+seed: 2026
+nam_phan_tich: 2026
+chi_lay_complete: true
+
+nap:
+  csv:
+    thu_muc: data/raw/2026_LoL_esports_match_data_from_OraclesElixir.csv
+    cot_bat_buoc:
+      - gameid
+      - year
+      - date
+      - patch
+      - position
+      - champion
+      - league
+      - result
+    cot_chuoi:
+      - patch
+  json:
+    thu_muc: data/external/datadragon/champion
+  ghep:
+    cot_patch: patch
+    cot_ten: champion
+
+lam_sach:
+  nam: 2026
+  chi_lay_complete: true
+
+phan_tich:
+  cot_vi_tri: position
+  cot_giai_dau: league
+  cot_ket_qua: result
+  cot_lop: [tag_1, tag_2]
+  phuong_phap_do_lech: total_variation_distance
+
+bieu_do:
+  dpi: 180
+  dinh_dang: png

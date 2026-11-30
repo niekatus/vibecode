@@ -1,0 +1,10 @@
+nap:
+  csv:
+    thu_muc: data/raw
+    cot_bat_buoc: [gameid, year, date, patch, position, champion, league, result]
+    cot_chuoi: [patch]
+  json:
+    thu_muc: data/external/champion
+  ghep:
+    cot_patch: patch
+    cot_ten: champion
